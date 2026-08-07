@@ -18,11 +18,14 @@ Research leading experts in AI-powered SEO content production and identify repea
 ```
 AI-Powered SEO Content Production/
 ├── README.md                          # Project overview and documentation
+├── SOP-CHEAT-SHEET.md                 # ⭐ Print-ready one-page SOP — pin it above your desk
 └── research/
     ├── report.md                      # ⭐ Comprehensive research report (main deliverable)
-    ├── action-plan.md                 # ⭐ Step-by-step implementation guide
+    ├── action-plan.md                 # � Step-by-step implementation guide
     ├── knowledge-base.md              # Quick-reference organized by topic
     ├── pattern-analysis.md            # Cross-expert pattern analysis
+    ├── playbook.md                    # ⭐ Actionable SOP — every recommendation cited
+    ├── worked-example.md              # ⭐ One piece, walked through all 6 stages with actual artifacts
     ├── sources.md                      # Expert profiles and source documentation
     ├── linkedin-posts/                # LinkedIn content analysis by expert
     │   ├── matt-diggity.md
@@ -92,10 +95,13 @@ Collected and organized public content from practitioners actively sharing SEO a
 | **`research/action-plan.md`** | Practical 90-day implementation guide with checklists |
 | **`research/knowledge-base.md`** | Quick-reference organized by 10 key topics |
 | **`research/pattern-analysis.md`** | Cross-expert pattern analysis with comparison matrix |
+| **`research/playbook.md`** | **Actionable SOP** — 6-stage workflow, 4 quality gates, GEO checklist, disagreement map, original ideas, honest weaknesses, and explicit non-recommendations. Every recommendation is cited to its expert source. |
+| **`research/worked-example.md`** | **One piece, all 6 stages** — a B2B SaaS comparison page walked end-to-end with the actual brief, prompt chain, Enhancement Ratio calculation (40.7%), and 60-day outcome. Shows what "good" looks like at every stage. |
+| **`SOP-CHEAT-SHEET.md`** | **Print-ready one-page** distillation of the playbook for daily use at the desk. Self-contained — does not require reading the playbook first. |
 
 ### Research Status: ✅ COMPLETE
 
-All 7 phases of the research plan are finished:
+All 8 phases of the research plan are finished:
 - ✅ Phase 1: Identify 10 SEO/AI experts
 - ✅ Phase 2: Collect LinkedIn posts (10 expert files)
 - ✅ Phase 3: Collect YouTube transcripts (10 expert files)
@@ -103,6 +109,8 @@ All 7 phases of the research plan are finished:
 - ✅ Phase 5: Create knowledge base
 - ✅ Phase 6: Write comprehensive report
 - ✅ Phase 7: Create action plan
+- ✅ Phase 8: Build actionable Playbook / SOP with citations, disagreements, rejections, original ideas, weaknesses, and non-recommendations
+- ✅ Phase 9: Walk one piece end-to-end through the playbook as a worked example
 
 ### Emerging Best Practices
 
@@ -124,10 +132,10 @@ Create a knowledge base that can be used to develop a practical AI SEO playbook 
 
 ## Next Steps
 
-1. **Synthesize Findings:** Create comprehensive framework document
-2. **Develop Playbook:** Build actionable AI SEO playbook
-3. **Test and Validate:** Implement strategies and measure results
-4. **Iterate and Improve:** Continuously refine based on performance
+1. ✅ **Synthesize Findings:** Create comprehensive framework document — done in `research/report.md`
+2. ✅ **Develop Playbook:** Build actionable AI SEO playbook — done in `research/playbook.md`
+3. **Test and Validate:** Run the 6-stage SOP on your next 5 pieces of content; compare enhancement ratios and Citation Log entries against outcomes
+4. **Iterate and Improve:** After 90 days, re-validate the 30% Enhancement Ratio threshold against your own performance data (see `research/playbook.md` §11, Weakness #1)
 
 ## Research Period
 
